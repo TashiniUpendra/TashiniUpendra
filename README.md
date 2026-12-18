@@ -148,5 +148,5 @@ A web-based platform connecting customers and service workers.
 ---
 
 <p align="center">
-  <b>💻 Keep Learning | Keep Building | Keep Growing 🚀</b>
+  <b>💻 Keep Learning | Keep Building | Keep Growing 🚀</b>    
 </p>
