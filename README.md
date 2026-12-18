@@ -11,16 +11,15 @@
 
 ### 🌱 About Me
 
-- 👩‍💻 I'm a passionate **Software Engineering Undergraduate at NIBM**
-- 🎓 Currently following a Higher National Diploma in Software Engineering
-- 🚀 Interested in **Software Development, Mobile App Development & Web Technologies**
-- 💻 Experienced with **Java, C#, HTML, CSS, JavaScript, PHP, Python & SQL**
-- 🔥 Working with **MySQL, Firebase, Oracle & Spring Boot**
-- 🤖 Exploring **Artificial Intelligence, Python & Emerging Technologies**
-- 🛠️ Enjoy developing real-world applications and solving problems through technology
-- 🤝 Open to **Internship Opportunities, Collaborations & Learning**
-- 📫 Reach me at **[tashiniupendra@gmail.com](mailto:tashiniupendra@gmail.com)**
-- ⚡ Fun fact: **I love turning ideas into working applications!**
+- 👩‍💻 Software Engineering Undergraduate at NIBM
+- 💡 Passionate about building creative and practical software solutions
+- 💻 Interested in Full-Stack Development, Mobile App Development & Software Engineering
+- ☕ Working with Java, C#, PHP, Python, JavaScript, HTML & CSS
+- 🗄️ Exploring Database Management, MySQL, Oracle & Firebase
+- 🤖 Interested in Artificial Intelligence and Emerging Technologies
+- 🌱 Always learning, experimenting and improving my technical skills
+- 🤝 Open to collaborating on innovative projects and exploring new opportunities
+- 🎯 My goal is to become a skilled Software Engineer and contribute to meaningful technology solutions
 
 ---
 
